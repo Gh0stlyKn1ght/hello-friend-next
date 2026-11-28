@@ -1,44 +1,26 @@
 {
-  "name": "hello-friend",
-  "version": "3.0.0",
-  "main": "index.js",
-  "author": "Radosław Kozieł <@panr> <radoslaw.koziel@gmail.com>",
-  "license": "MIT",
+  "name": "hello-friend-next",
+  "version": "1.0.0",
+  "description": "A Markdown field journal inspired by the original Hello Friend Hugo theme.",
   "scripts": {
-    "test": "echo 'Test'"
+    "build": "next build --webpack",
+    "dev": "next dev",
+    "test": "npm run build && node --test scripts/export.test.mjs"
   },
-  "browserslist": [
-    "last 2 versions",
-    ">1%",
-    "not dead"
-  ],
-  "comments": {
-    "dependencies": {
-      "yarn": "project"
-    },
-    "devDependencies": {
-      "browserslist": "project",
-      "clipboard": "project",
-      "eslint-config-airbnb": "project",
-      "eslint-config-prettier": "project",
-      "eslint-plugin-jsx-a11y": "project",
-      "husky": "project"
-    }
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
   },
   "dependencies": {
-    "yarn": "^1.22.10"
-  },
-  "devDependencies": {
-    "browserslist": "^4.16.5",
-    "clipboard": "^2.0.4",
-    "eslint-config-airbnb": "^18.2.0",
-    "eslint-config-prettier": "^8.1.0",
-    "eslint-plugin-jsx-a11y": "^6.2.1",
-    "husky": "^5.1.3"
-  },
-  "husky": {
-    "hooks": {
-      "pre-push": "yarn build && git add . && git commit --amend --no-edit"
-    }
+    "@iarna/toml": "^2.2.5",
+    "gray-matter": "^4.0.3",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
   }
 }
