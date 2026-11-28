@@ -17,6 +17,12 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000). There are no environment variables, accounts, or database to set up.
 
+Press **Ctrl+C** in the terminal to stop the dev server.
+
+### If the dev preview reports a JSON error
+
+If Next.js shows `Unexpected end of JSON input`, stop the dev server and restart it with `npm run dev`. If the error persists, stop it again, delete the generated `.next/dev/` directory from the repository root, then restart and refresh the browser. This clears only development output and leaves Markdown, source files, and the production export untouched. [Next.js issue #96259](https://github.com/vercel/next.js/issues/96259) tracks the dev-server error.
+
 ## Write a post
 
 Add a Markdown file to `content/post/`. Its filename becomes the URL slug, so `content/post/field-notes.md` appears at `/post/field-notes/`. Posts sort newest first by `date`. Use YAML or TOML front matter. For example:
