@@ -1,0 +1,174 @@
+@font-face {
+  font-family: Inter;
+  src: url("/Inter-Regular.woff2");
+}
+@font-face {
+  font-family: Inter;
+  src: url("/Inter-Bold.woff2");
+  font-weight: 700;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #0b0b0f;
+  color: #f7f5ec;
+  font:
+    1rem/1.55 Inter,
+    Arial,
+    sans-serif;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.25em;
+}
+a:focus-visible {
+  outline: 3px solid #e85396;
+  outline-offset: 4px;
+}
+header,
+.listing,
+.hero {
+  padding: clamp(1rem, 4vw, 4rem);
+}
+header,
+nav,
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+}
+header {
+  justify-content: space-between;
+  border-bottom: 1px solid #67666a;
+  padding-block: 1rem;
+  flex-wrap: wrap;
+}
+header a,
+.index a {
+  text-decoration: none;
+}
+header a:hover,
+.index a:hover strong {
+  text-decoration: underline;
+}
+.brand {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.07em;
+  gap: 0.35rem;
+}
+.brand i {
+  width: 0.48em;
+  height: 0.84em;
+  background: #fb72ac;
+}
+nav,
+time,
+.meta,
+.cta {
+  font: 0.83rem/1.5 monospace;
+}
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: 5vw;
+  border-bottom: 1px solid #67666a;
+}
+.hero h1,
+.listing h1 {
+  font-size: clamp(3.8rem, 9vw, 9rem);
+  letter-spacing: -0.08em;
+  line-height: 0.9;
+  margin: 0.35em 0;
+}
+.hero p {
+  max-width: 36ch;
+  font-size: 1.25rem;
+}
+.hero img {
+  width: 100%;
+  max-height: 32rem;
+  object-fit: cover;
+  filter: grayscale(1);
+}
+.cta {
+  display: inline-block;
+  background: #faf7ed;
+  color: #111;
+  padding: 0.7rem 1rem;
+  text-decoration: none;
+  margin: 1rem 0;
+}
+.index {
+  list-style: none;
+  padding: 0;
+}
+.index a {
+  display: grid;
+  grid-template-columns: minmax(7rem, 18%) 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid #666;
+}
+.index strong {
+  font-size: 1.3rem;
+}
+article {
+  background: #f7f2e7;
+  color: #211e1a;
+  min-height: 90vh;
+  padding: clamp(1.2rem, 5vw, 5rem);
+}
+.reader {
+  max-width: 65ch;
+  margin: auto;
+  font:
+    1.25rem/1.7 Georgia,
+    serif;
+}
+.reader h1 {
+  font-size: clamp(2.7rem, 6vw, 5rem);
+  line-height: 1.03;
+  letter-spacing: -0.055em;
+  margin: 0.45em 0;
+}
+.reader pre {
+  background: #17171b;
+  color: #f7f2e7;
+  padding: 1rem;
+  overflow: auto;
+  font-size: 0.9rem;
+}
+.reader blockquote {
+  margin-left: 0;
+  padding-left: 1rem;
+  border-left: 3px solid #984369;
+}
+.cover,
+.reader img {
+  max-width: 100%;
+}
+.skip {
+  position: absolute;
+  left: -100vw;
+}
+.skip:focus {
+  left: 1rem;
+  background: #111;
+  padding: 0.5rem;
+}
+@media (max-width: 640px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .index a {
+    gap: 0.5rem;
+  }
+  nav {
+    gap: 0.8rem;
+  }
+}

@@ -1,5 +1,9 @@
 # Hello Friend
 
+## Next.js edition
+
+Run `cd next`, `npm ci`, and `npm run dev` with Node 22 or newer. For a static site, run `npm run build` and serve `next/out`. The app reads the Markdown in `exampleSite/content` at build time. Put new post cover images in `next/public/img`. The Hugo edition is documented below.
+
 ## The theme is no longer maintained, but can still be used
 
 Even if the repository is archived you can still use the theme, fork it, download it, expand it, etc. Remember that each Hugo theme is a module that can be modified to match your needs. The theme is fully "open" and it depends only on the internal engines implemented in Hugo.
